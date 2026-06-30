@@ -1,11 +1,14 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { personalInfo } from "@/data/portfolioData";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const pathname = usePathname();
+  const isAboutPage = pathname === "/about";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,11 +23,11 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { label: "About", href: "#about" },
-    { label: "Skills", href: "#skills" },
-    { label: "Works", href: "#work" },
-    { label: "Services", href: "#services" },
-    { label: "Contact", href: "#contact" },
+    { label: "About", href: "/about" },
+    { label: "Skills", href: isAboutPage ? "/#skills" : "#skills" },
+    { label: "Works", href: isAboutPage ? "/#work" : "#work" },
+    { label: "Services", href: isAboutPage ? "/#services" : "#services" },
+    { label: "Contact", href: isAboutPage ? "/#contact" : "#contact" },
   ];
 
   return (
@@ -38,7 +41,7 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 group">
+          <a href="/" className="flex items-center gap-2 group">
             <span className="font-mono text-xl font-bold tracking-tight text-white">
               <span className="text-accent-blue font-bold">&lt;</span>
               {personalInfo.name.split(" ")[0]}
