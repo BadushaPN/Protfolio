@@ -115,7 +115,7 @@ export default function TerminalHero() {
             <div className="flex flex-wrap gap-4 mt-2">
               <a
                 href="#work"
-                className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-accent-blue/25 hover:bg-blue-600 hover:shadow-blue-500/25 transition-all duration-300 transform hover:-translate-y-0.5"
+                className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-accent-blue/25 hover:bg-fuchsia-600 hover:shadow-fuchsia-500/25 transition-all duration-300 transform hover:-translate-y-0.5"
               >
                 View My Shipped Work
               </a>

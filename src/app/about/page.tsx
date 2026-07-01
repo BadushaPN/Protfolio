@@ -45,7 +45,7 @@ export default function AboutPage() {
                 <div className="flex flex-wrap gap-4 mt-2">
                   <a
                     href="#narrative"
-                    className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-accent-blue/20 hover:bg-blue-600 hover:shadow-blue-500/20 transition-all duration-300 transform hover:-translate-y-0.5"
+                    className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-accent-blue/20 hover:bg-fuchsia-600 hover:shadow-fuchsia-500/20 transition-all duration-300 transform hover:-translate-y-0.5"
                   >
                     Read My Journey
                   </a>
@@ -927,7 +927,7 @@ export default function AboutPage() {
                     href="https://github.com/badushapn"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-4 py-2.5 text-sm font-semibold text-white shadow-lg hover:bg-blue-600 transition-colors text-center"
+                    className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-4 py-2.5 text-sm font-semibold text-white shadow-lg hover:bg-fuchsia-600 transition-colors text-center"
                   >
                     Inspect my GitHub
                   </a>
@@ -958,7 +958,7 @@ export default function AboutPage() {
                     href="https://wa.me/919876543210"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-lg bg-accent-indigo px-4 py-2.5 text-sm font-semibold text-white shadow-lg hover:bg-indigo-600 transition-colors text-center"
+                    className="inline-flex items-center justify-center rounded-lg bg-accent-indigo px-4 py-2.5 text-sm font-semibold text-white shadow-lg hover:bg-violet-600 transition-colors text-center"
                   >
                     Message via WhatsApp
                   </a>
