@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #090514;
+  --background: #030712;
   --foreground: #f5f3ff;
-  --card: #160e29;
+  --card: #0a0e1a;
   --card-foreground: #faf9ff;
 }
 
@@ -14,10 +14,10 @@
   --font-mono: var(--font-geist-mono), monospace;
   
   /* Cyberpunk Neon Accents */
-  --color-accent-blue: #d946ef;
-  --color-accent-indigo: #8b5cf6;
-  --color-accent-cyan: #a3e635;
-  --color-dark-surface: #0b0f19;
+  --color-accent-blue: #00f0ff;
+  --color-accent-indigo: #ab3dff;
+  --color-accent-cyan: #39ff14;
+  --color-dark-surface: #050814;
   --color-dark-border: rgba(255, 255, 255, 0.08);
 }
 
@@ -28,17 +28,17 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #090514;
+  background: var(--background);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2e1857;
+  background: #131e3d;
   border-radius: 9999px;
-  border: 2px solid #090514;
+  border: 2px solid var(--background);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #43207a;
+  background: #213164;
 }
 
 html {
@@ -54,7 +54,7 @@ body {
 
 /* Glassmorphism helpers */
 .glass-card {
-  background: rgba(12, 6, 22, 0.65);
+  background: rgba(10, 14, 26, 0.65);
   backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.06);
 }
@@ -65,9 +65,9 @@ body {
 
 .glass-card-hover:hover {
   transform: translateY(-4px);
-  background: rgba(19, 10, 36, 0.75);
-  border-color: rgba(217, 70, 239, 0.3);
-  box-shadow: 0 10px 30px -10px rgba(217, 70, 239, 0.15);
+  background: rgba(15, 22, 42, 0.75);
+  border-color: rgba(0, 240, 255, 0.3);
+  box-shadow: 0 10px 30px -10px rgba(0, 240, 255, 0.15);
 }
 
 /* Typing cursor animation for Terminal Hero */
@@ -81,10 +81,10 @@ body {
 
 /* Glow effects */
 .glow-blue {
-  box-shadow: 0 0 40px -10px rgba(217, 70, 239, 0.25);
+  box-shadow: 0 0 40px -10px rgba(0, 240, 255, 0.25);
 }
 
 .glow-indigo {
-  box-shadow: 0 0 40px -10px rgba(139, 92, 246, 0.3);
+  box-shadow: 0 0 40px -10px rgba(171, 61, 255, 0.3);
 }
 

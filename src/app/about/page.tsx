@@ -47,7 +47,7 @@ export default function AboutPage() {
                   <div className="flex flex-wrap gap-4 mt-2">
                     <a
                       href="#narrative"
-                      className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-accent-blue/20 hover:bg-fuchsia-600 hover:shadow-fuchsia-500/20 transition-all duration-300 transform hover:-translate-y-0.5"
+                      className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-6 py-3.5 text-sm font-bold text-zinc-950 shadow-lg shadow-accent-blue/20 hover:bg-accent-cyan hover:shadow-accent-cyan/20 transition-all duration-300 transform hover:-translate-y-0.5"
                     >
                       Read My Journey
                     </a>
@@ -398,7 +398,7 @@ export default function AboutPage() {
                     onClick={() => setActiveTab("learnli")}
                     className={`px-4 py-2 rounded-md text-xs font-mono font-semibold transition-all ${
                       activeTab === "learnli"
-                        ? "bg-accent-blue text-white shadow-md"
+                        ? "bg-accent-blue text-zinc-950 shadow-md"
                         : "text-zinc-400 hover:text-zinc-200"
                     }`}
                   >
@@ -408,7 +408,7 @@ export default function AboutPage() {
                     onClick={() => setActiveTab("soulful-haven")}
                     className={`px-4 py-2 rounded-md text-xs font-mono font-semibold transition-all ${
                       activeTab === "soulful-haven"
-                        ? "bg-accent-blue text-white shadow-md"
+                        ? "bg-accent-blue text-zinc-950 shadow-md"
                         : "text-zinc-400 hover:text-zinc-200"
                     }`}
                   >
@@ -418,7 +418,7 @@ export default function AboutPage() {
                     onClick={() => setActiveTab("weddingsnap")}
                     className={`px-4 py-2 rounded-md text-xs font-mono font-semibold transition-all ${
                       activeTab === "weddingsnap"
-                        ? "bg-accent-blue text-white shadow-md"
+                        ? "bg-accent-blue text-zinc-950 shadow-md"
                         : "text-zinc-400 hover:text-zinc-200"
                     }`}
                   >
@@ -947,7 +947,7 @@ export default function AboutPage() {
                       href="https://github.com/badushapn"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-4 py-2.5 text-sm font-semibold text-white shadow-lg hover:bg-fuchsia-600 transition-colors text-center"
+                      className="inline-flex items-center justify-center rounded-lg bg-accent-blue px-4 py-2.5 text-sm font-bold text-zinc-950 shadow-lg hover:bg-accent-cyan transition-colors text-center"
                     >
                       Inspect my GitHub
                     </a>

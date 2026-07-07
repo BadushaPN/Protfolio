@@ -67,7 +67,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <a
               href="#contact"
-              className="inline-flex items-center justify-center rounded-lg bg-accent-blue/10 px-4 py-2 text-sm font-medium text-accent-blue border border-accent-blue/20 hover:bg-accent-blue hover:text-white transition-all duration-300"
+              className="inline-flex items-center justify-center rounded-lg bg-accent-blue/10 px-4 py-2 text-sm font-medium text-accent-blue border border-accent-blue/20 hover:bg-accent-blue hover:text-zinc-950 transition-all duration-300"
             >
               Open to Opportunities
             </a>
@@ -126,7 +126,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={() => setIsOpen(false)}
-              className="flex w-full items-center justify-center rounded-lg bg-accent-blue/10 px-4 py-2.5 text-sm font-medium text-accent-blue border border-accent-blue/20 hover:bg-accent-blue hover:text-white transition-all duration-300"
+              className="flex w-full items-center justify-center rounded-lg bg-accent-blue/10 px-4 py-2.5 text-sm font-medium text-accent-blue border border-accent-blue/20 hover:bg-accent-blue hover:text-zinc-950 transition-all duration-300"
             >
               Open to Opportunities
             </a>
